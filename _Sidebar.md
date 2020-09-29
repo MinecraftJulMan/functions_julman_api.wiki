@@ -2,5 +2,5 @@
 
 ## Static
 
-### Clases
-[**Functions**]()
+### Classes
+[**Functions**])
