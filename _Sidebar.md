@@ -3,4 +3,4 @@
 ## Static
 
 ### Classes
-[**Functions**])
+[**Functions**](https://github.com/MinecraftJulMan/functions_julman_api/wiki/Functions)
