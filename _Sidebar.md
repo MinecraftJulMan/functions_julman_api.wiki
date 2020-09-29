@@ -1,6 +1,6 @@
 # Nav Bar
 
-**[Home](https://github.com/MinecraftJulMan/functions_julman_api/wiki)**
+_**[Home](https://github.com/MinecraftJulMan/functions_julman_api/wiki)**_
 
 ## Static
 
