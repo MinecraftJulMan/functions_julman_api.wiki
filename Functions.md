@@ -2,11 +2,15 @@
 
 This is the main API's class.
 
-## Static
+## Index
+- [Not Static](https://github.com/MinecraftJulMan/functions_julman_api/wiki/Functions#not-static)
+- [Static](https://github.com/MinecraftJulMan/functions_julman_api/wiki/Functions#static)
+
+## Not Static
 
 ### Methods
 
-#### add(name, callback) ([go to source](https://github.com/MinecraftJulMan/functions_julman_api/blob/001d9fa5f5485a449e5b1615abed52400d50cdc1/typings/index.d.ts#L16))
+#### add(name, callback) ([go to source](https://github.com/MinecraftJulMan/functions_julman_api/blob/master/typings/index.d.ts#L16))
 
 1. Params
     - *name*: **String** -> The name for the function ***(arg0 = String -> the function name)***
@@ -18,7 +22,7 @@ This is the main API's class.
 3. Returns
    - *void*
 
-#### remove(name) ([go to source](https://github.com/MinecraftJulMan/functions_julman_api/blob/001d9fa5f5485a449e5b1615abed52400d50cdc1/typings/index.d.ts#L26))
+#### remove(name) ([go to source](https://github.com/MinecraftJulMan/functions_julman_api/blob/master/typings/index.d.ts#L26))
 
 1. Params
     - *name*: **String** -> The function's name to remove
@@ -29,7 +33,7 @@ This is the main API's class.
 3. Returns
     - *(arg0: String) => void*: The function removed
 
-#### execute(name) ([go to source](https://github.com/MinecraftJulMan/functions_julman_api/blob/001d9fa5f5485a449e5b1615abed52400d50cdc1/typings/index.d.ts#L35))
+#### execute(name) ([go to source](https://github.com/MinecraftJulMan/functions_julman_api/blob/master/typings/index.d.ts#L35))
 
 1. Params
     - *name*: **String** -> The function's name to execute
@@ -39,3 +43,18 @@ This is the main API's class.
 
 3. Returns
     - *void*
+
+## Static
+
+### Methods
+
+#### instance() ([go to source](https://github.com/MinecraftJulMan/functions_julman_api/blob/master/typings/index.d.ts#L46))
+
+1. Params
+    - *Nothing*
+
+2. Throws
+    - *Nothing*
+
+3. Returns
+    - *[Functions](https://github.com/MinecraftJulMan/functions_julman_api/wiki/Functions)*
