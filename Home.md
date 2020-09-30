@@ -1,5 +1,10 @@
 # Welcome to the Functions_JulMan_API wiki!
 
+## Doc version
+**latest**
+
+<br>
+
 There's the documentation for this npm package/api !
 
 I use "**api**" declaration for get the api in code :
