@@ -47,6 +47,17 @@ This is the main API's class.
 3. Returns
     - *void*
 
+#### clear() ([go to source](https://github.com/MinecraftJulMan/functions_julman_api/blob/master/typings/index.d.ts#L46))
+
+1. Params
+    - *Nothing*
+
+2. Throws
+    - *Nothing*
+
+3. Returns
+    - *void*
+
 ## Static
 
 ### Methods
