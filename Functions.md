@@ -2,6 +2,9 @@
 
 This is the main API's class.
 
+## Doc versions
+**latest**
+
 ## Index
 - [Not Static](https://github.com/MinecraftJulMan/functions_julman_api/wiki/Functions#not-static)
 - [Static](https://github.com/MinecraftJulMan/functions_julman_api/wiki/Functions#static)
