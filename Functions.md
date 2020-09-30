@@ -58,7 +58,7 @@ This is the main API's class.
 3. Returns
     - *void*
 
-#### replace(name, new_callback) ([go to source](https://github.com/MinecraftJulMan/functions_julman_api/blob/master/typings/index.d.ts#L74))
+#### replace(name, new_callback) ([go to source](https://github.com/MinecraftJulMan/functions_julman_api/blob/master/typings/index.d.ts#L75))
 
 1. Params
     - *name*: **String** -> The function name to edit
